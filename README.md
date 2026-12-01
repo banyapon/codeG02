@@ -1,64 +1,79 @@
-# codeG02 — BONE WYRM 🐉🦴
+# codeG02 — BONE WYRM 🐉🩸
 
-▶️ **Showcase / Parallax demo:** https://banyapon.github.io/codeG02/
+▶️ **Play:** https://banyapon.github.io/codeG02/ — boots straight into the game (Godot 4.3 Web / WebGL 2, fullscreen, landscape).
 
-![key art](assets/img/keyart.webp)
+![title](docs/01_title.jpg)
 
 ## 🇹🇭 ภาษาไทย
 
-**codeG02 · BONE WYRM** คือโปรเจกต์งานภาพ (art prototype) สำหรับเกม **Side-Scrolling Space Shooter**
-ตัวละครหลักคือ **นักรบมังกรสีน้ำเงินสวมเกราะทองและเงิน** มีผู้ขี่ **ผมสีน้ำตาล**
-สไตล์ภาพ: **sketch / rough ลงสีดิบ, Gothic โหด, อวกาศแห่งเนื้อและกระดูก**
+**BONE WYRM** เกมยิงแนว Side-Scrolling (shmup) โทน Gothic เนื้อและกระดูก สร้างด้วย **Godot 4.3**
 
-- หน้า Title พร้อม Key Art และชื่อเกมด้วยฟอนต์ฟรี (Pirata One, OFL)
-- เดโม Parallax **5 เลเยอร์**: Background 3 ชั้น + Foreground 2 ชั้น เลื่อนด้วยความเร็วต่างกัน
-  เปิด/ปิดแต่ละเลเยอร์ และปรับความเร็วได้ (เหมาะใช้สอนเรื่อง Parallax)
-- มังกรบังคับได้ด้วย ลูกศร / WASD ยิงด้วย Space หรือคลิก มีศัตรูตัวอย่าง 2 แบบ
-- แกลเลอรีแสดง asset ทุกไฟล์
+**เรื่องย่อ:** วาเร็ก แอชบอร์น อัศวินมังกรผมยาวสีน้ำตาล ถูกผู้สำเร็จราชการมัลเกรฟตราหน้าว่าเป็น **กบฏ**
+และถูกกล่าวหาว่าปลดปล่อยสิบอสุรกาย เขาจึงขี่มังกรน้ำเงิน "อัซราธ" พร้อมลูกมังกร "สลิเวอร์"
+ออกล่าบอสทั้ง 10 เพื่อกอบกู้ชื่อเสียง — และค้นพบว่าผู้อยู่เบื้องหลังที่แท้จริงคือใคร
+
+- 10 ด่าน · บอส 10 ตัว ท่าโจมตีไม่ซ้ำ (เกลียว, เลเซอร์กวาด, ฝูงติดตาม, กำแพงกระสุนมีช่อง, เรียกลูกน้อง, พุ่งชน, กระสุนแตก, ฝนเลือด …) และเปลี่ยนเฟสเมื่อเลือดลด
+- กระสุน 5 แบบ (ปลดล็อกตามด่าน, อัปเกรดได้ 3 ระดับด้วยลูกแก้ว P)
+- พลังพิเศษ 4 อย่าง มีคูลดาวน์: โล่ Aegis · หยุดเวลา Rift · คำรามมังกรล้างจอ Roar · คลั่งเลือด Rage
+- ลูกมังกรผู้ช่วยบินวนรอบตัวและยิงช่วย
+- แอนิเมชัน 8 เฟรม (มังกร+ผู้ขี่, ลูกมังกร, ศัตรู, ระเบิดเลือด) + อนุภาคเลือดเมื่อศัตรูตาย
+- คัตซีนภาพวาดหมึกขาวดำ-แดง สไตล์คอมิกนัวร์ ภาษาอังกฤษ + ไทย
+- เซฟด่านอัตโนมัติ (Continue / Level Select / คะแนนสูงสุด) — บนเว็บเก็บใน IndexedDB ของเบราว์เซอร์
+- รองรับ เมาส์ · คีย์บอร์ด · ทัชสกรีน, เต็มจอ, บังคับแนวนอน (มีหน้าบอกให้หมุนจอ)
 
 ## 🇬🇧 English
 
-**codeG02 · BONE WYRM** is the visual-development prototype for a gothic flesh-and-bone side-scrolling space shooter.
-The hero is a **blue dragon in gold & silver armour ridden by a brown-haired warrior**.
-The page has a title screen, a live **5-layer parallax demo** (3 background + 2 foreground; arrow keys/WASD to fly, Space/click to fire, per-layer toggles and a speed slider) and an art gallery.
-Plain HTML + Canvas 2D, no build step.
+Varek Ashborne — a long-haired dragon knight — was **branded a traitor** by Regent Malgrave and blamed for the Ten Abominations.
+Riding the armoured blue dragon **Azhrath** with the hatchling **Sliver**, he hunts all ten to restore his name.
 
-## Assets (`assets/img/`)
+![gameplay](docs/04_gameplay.jpg)
+![boss](docs/07_boss_final.jpg)
+![cutscene](docs/02_cutscene.jpg)
 
-| File | Size | Use |
-|---|---|---|
-| `keyart.webp` | 1280×720 | Key / title art |
-| `player_dragon.webp` | 1027×562, transparent | Player sprite (side view, faces right) |
-| `player_dragon_small.png` | 513×281, transparent | Small PNG version (favicon / engines) |
-| `player_dragon_alt.webp` | 1159×628, transparent | Alternate pose |
-| `enemy_bonewasp.webp` | transparent | Enemy: skull-headed bone wasp |
-| `enemy_eyehorror.webp` | transparent | Enemy: ribcage eyeball horror |
-| `bg1_far.webp` | 2560×720, opaque, seamless | Parallax BG 1 (far nebula) — speed ×0.08 |
-| `bg2_mid.webp` | 2560×720, transparent, seamless | Parallax BG 2 (bone cathedrals) — ×0.25 |
-| `bg3_near.webp` | 2560×720, transparent, seamless | Parallax BG 3 (rib debris) — ×0.55 |
-| `fg1_spires.webp` | 2560×720, transparent, tileable | Foreground 1 (spires / tendrils) — ×1.3 |
-| `fg2_tendrils.webp` | 2560×720, transparent, tileable | Foreground 2 (blurred silhouettes) — ×2.0 |
+### Controls
 
-`assets/raw/` keeps the original generated images (green-screen versions). `tools_process.py`
-re-builds `assets/img/` (chroma key + despill, mirror-tiling, cropping, WebP export):
-`pip install pillow numpy && python3 tools_process.py`.
+| | Keyboard | Mouse | Touch |
+|---|---|---|---|
+| Move | WASD / Arrows | ship follows cursor | drag anywhere (relative) |
+| Fire | auto | auto | auto |
+| Switch weapon | Q / E / Tab | right-click / wheel | weapon button (bottom-left) |
+| Powers | Z X C V (or 1-4) | click power buttons | power buttons (bottom-right) |
+| Pause | Esc / P | II button | II button |
+| Fullscreen | F | Fullscreen button | first tap |
 
-## Run locally
+### Weapons (5) & powers (4)
+Bone Shards (spread) · Frost Lance (piercing) · Hellfire (short-range stream) · Soul Wisps (homing) · Thunder Chain (chain lightning).
+Powers: **Aegis** shield (eats bullets) · **Time Rift** (enemies at 35% speed) · **Dragon Roar** (clears bullets, damages all) · **Blood Rage** (×2 fire rate, ×1.6 damage).
+
+### Project layout
+
+| Path | |
+|---|---|
+| `scripts/data.gd` | **All content**: levels, bosses + pattern lists, weapons, powers, story (EN/TH) |
+| `scripts/game.gd` | gameplay (`simulate(dt)`), boss pattern library, bullets, collisions, HUD |
+| `scripts/main.gd` | title, level select, cutscene flow, results, pause |
+| `scripts/cutscene.gd` | comic-panel cutscenes (push-in + typewriter) |
+| `scripts/save.gd` | autoload save (user:// → IndexedDB on web) |
+| `tests/autoplay.gd` | headless CI test: autopilot clears level 1, runs every boss |
+| `tools/build_assets.py` | asset pipeline: green-screen key, 8-frame sheets, blood FX, seamless layers |
+| `game/` | game textures (imported lossy to keep the web build small) |
+| `art/raw/` | original AI-generated images · `art/showcase/` first art pass |
+| `fonts/` | Pirata One + Sarabun with OFL licenses |
+
+### Build
 
 ```bash
-python3 -m http.server 8000   # open http://localhost:8000
+godot --headless --import --path .
+godot --headless --path . --script res://tests/autoplay.gd      # smoke test
+godot --headless --path . --export-release "Web" build/web/index.html
 ```
+Web preset: threads **off** (no COOP/COEP headers needed on GitHub Pages), canvas resize policy *adaptive*,
+stretch `canvas_items` + `expand`, head include adds fullscreen-on-tap, `screen.orientation.lock('landscape')`
+and a rotate-your-device overlay. CI (`.github/workflows/deploy-web.yml`) tests, exports and deploys to Pages on every push.
 
 ## Credits & licenses
+- **Art:** AI-generated from the author's prompts, then keyed/sliced/tiled with `tools/build_assets.py`. Prototype art — review before commercial use.
+- **Fonts:** [Pirata One](https://fonts.google.com/specimen/Pirata+One) (© 2012 Rodrigo Fuenzalida, Nicolas Massi) and [Sarabun](https://fonts.google.com/specimen/Sarabun) (© 2018 The Sarabun Project Authors), both **SIL Open Font License 1.1** — `fonts/OFL-*.txt`.
+- No audio yet.
 
-- **Art:** AI-generated (image generation model) from prompts by the author, then keyed, cleaned and tiled with `tools_process.py`. Prototype art — review before commercial use.
-- **Title font:** [Pirata One](https://fonts.google.com/specimen/Pirata+One) © 2012 Rodrigo Fuenzalida, Nicolas Massi — **SIL Open Font License 1.1**, see [`assets/fonts/OFL.txt`](assets/fonts/OFL.txt).
-- Code: free to use for teaching.
-
-## Project code naming
-
-Prototypes are numbered **codeG01, codeG02, codeG03 …** — one repository per prototype
-(codeG01 = card-deck RPG in Godot).
-
----
-by Banyapon Poolsawas
+Prototype series: **codeG01, codeG02 …** — one repo per prototype. by Banyapon Poolsawas
