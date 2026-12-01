@@ -60,7 +60,7 @@ func _ready() -> void:
 	skip.offset_left = -130; skip.offset_right = -14; skip.offset_top = 6; skip.offset_bottom = 42
 	skip.pressed.connect(_finish)
 	add_child(skip)
-	var hint := U.label("click / tap / space ▸", 14, Color(0.6, 0.55, 0.5))
+	var hint := U.label("click / tap / space  >>", 14, Color(0.6, 0.55, 0.5))
 	hint.set_anchors_preset(Control.PRESET_TOP_LEFT)
 	hint.position = Vector2(16, 12)
 	add_child(hint)

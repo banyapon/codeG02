@@ -156,7 +156,7 @@ func show_level_select() -> void:
 		var L: Dictionary = Data.LEVELS[i]
 		var open := i < Save.unlocked
 		var best := int(Save.best.get(i, 0))
-		var b := U.button(("%d · %s" % [i + 1, L["name"]]) + (("   ★ %d" % best) if best > 0 else "") if open else "%d · — sealed —" % (i + 1), 22, 440)
+		var b := U.button(("%d · %s" % [i + 1, L["name"]]) + (("   best %d" % best) if best > 0 else "") if open else "%d · — sealed —" % (i + 1), 22, 440)
 		b.disabled = not open
 		b.pressed.connect(start_level.bind(i))
 		grid.add_child(b)
